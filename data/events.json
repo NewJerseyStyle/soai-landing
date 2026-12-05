@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-04T02:54:21.038239Z",
+  "generated_at": "2026-12-05T10:17:43.572286Z",
   "events": [
+    {
+      "id": "d5968c4b6781acd6c1041ee4d743842c",
+      "title": "Supporting Govt Measures On Cybersecurity (Only Available in TC/SC)",
+      "start_time": "04 Dec 2026",
+      "location": "Hong Kong Science Park",
+      "source": "HKSTP",
+      "url": "https://www.hkstp.org/en/park-life/news-and-events/news/supporting-govt-measures-on-cybersecurity",
+      "tags": [
+        "AI"
+      ]
+    },
     {
       "id": "3c99a8f70843948026523e39adcd5a1a",
       "title": "HKSTP Welcomes Dr Lai Ka Ying Home After Historic Space Mission",
@@ -8,6 +19,17 @@
       "location": "Hong Kong Science Park",
       "source": "HKSTP",
       "url": "https://www.hkstp.org/en/park-life/news-and-events/news/all-news/homecoming",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "ae3b254b4e1f94147ec429c17bb7d580",
+      "title": "HKSTP Partners with Tencent Cloud TVP to Launch OPC BUILD ProgrammeThe First AI Masterclass from AI Training to AI Entrepreneurship",
+      "start_time": "24 Nov 2026",
+      "location": "Hong Kong Science Park",
+      "source": "HKSTP",
+      "url": "https://www.hkstp.org/en/park-life/news-and-events/news/hkstp-opc-build-kick-off",
       "tags": [
         "AI"
       ]
