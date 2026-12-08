@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:03:33.230218Z",
+  "generated_at": "2026-12-08T12:53:21.258673Z",
   "events": [
     {
       "id": "d5968c4b6781acd6c1041ee4d743842c",
@@ -8,6 +8,17 @@
       "location": "Hong Kong Science Park",
       "source": "HKSTP",
       "url": "https://www.hkstp.org/en/park-life/news-and-events/news/supporting-govt-measures-on-cybersecurity",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "dd9a4cebc12dc6d431fdf7bdc4c9243d",
+      "title": "Cummins Opened Its First AI Lab at Hong Kong Science Park",
+      "start_time": "03 Dec 2026",
+      "location": "Hong Kong Science Park",
+      "source": "HKSTP",
+      "url": "https://www.hkstp.org/en/park-life/news-and-events/news/all-news/cummins-hk",
       "tags": [
         "AI"
       ]
@@ -162,17 +173,6 @@
       "location": "Hong Kong Science Park",
       "source": "HKSTP",
       "url": "https://www.hkstp.org/en/park-life/news-and-events/news/HKSTP-Powers-Tech-Companies-Go-Global-at-WAIC-2026",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "9ee827e37e0b4ed6c25a9ee038dceef2",
-      "title": "HKSTP Kicks Off Summer Talent Fest 2026 and Launches AI for All Inclusive Programme",
-      "start_time": "14 Jul 2026",
-      "location": "Hong Kong Science Park",
-      "source": "HKSTP",
-      "url": "https://www.hkstp.org/en/park-life/news-and-events/news/HKSTP-Kicks-Off-Summer-Talent-Fest-2026",
       "tags": [
         "AI"
       ]
