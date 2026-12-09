@@ -1,17 +1,6 @@
 {
-  "generated_at": "2026-12-08T12:53:21.258673Z",
+  "generated_at": "2026-12-09T14:22:24.056881Z",
   "events": [
-    {
-      "id": "d5968c4b6781acd6c1041ee4d743842c",
-      "title": "Supporting Govt Measures On Cybersecurity (Only Available in TC/SC)",
-      "start_time": "04 Dec 2026",
-      "location": "Hong Kong Science Park",
-      "source": "HKSTP",
-      "url": "https://www.hkstp.org/en/park-life/news-and-events/news/supporting-govt-measures-on-cybersecurity",
-      "tags": [
-        "AI"
-      ]
-    },
     {
       "id": "dd9a4cebc12dc6d431fdf7bdc4c9243d",
       "title": "Cummins Opened Its First AI Lab at Hong Kong Science Park",
@@ -41,6 +30,17 @@
       "location": "Hong Kong Science Park",
       "source": "HKSTP",
       "url": "https://www.hkstp.org/en/park-life/news-and-events/news/hkstp-opc-build-kick-off",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "5d58271bcdd3a49ac9b756759ee83923",
+      "title": "HKSTP Expands Talent Foundry for Full Roll-out of AI for All Inclusive Programme",
+      "start_time": "20 Nov 2026",
+      "location": "Hong Kong Science Park",
+      "source": "HKSTP",
+      "url": "https://www.hkstp.org/en/park-life/news-and-events/news/all-news/al-for-all",
       "tags": [
         "AI"
       ]
