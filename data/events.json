@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T16:57:12.766087Z",
+  "generated_at": "2026-12-15T21:17:43.504953Z",
   "events": [
     {
       "id": "dd9a4cebc12dc6d431fdf7bdc4c9243d",
@@ -162,17 +162,6 @@
       "location": "Hong Kong Science Park",
       "source": "HKSTP",
       "url": "https://www.hkstp.org/en/park-life/news-and-events/news/HKSTP-Renew-MoU-With-CSD",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "5f60337fdfacb85ba0c00e644b3aa068",
-      "title": "HKSTP Powers Tech Companies' Go Global at WAIC 2026",
-      "start_time": "20 Jul 2026",
-      "location": "Hong Kong Science Park",
-      "source": "HKSTP",
-      "url": "https://www.hkstp.org/en/park-life/news-and-events/news/HKSTP-Powers-Tech-Companies-Go-Global-at-WAIC-2026",
       "tags": [
         "AI"
       ]
