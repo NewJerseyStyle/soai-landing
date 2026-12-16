@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-15T21:17:43.504953Z",
+  "generated_at": "2026-12-16T13:14:04.859220Z",
   "events": [
+    {
+      "id": "fc799b87ecdb77abd0606ecc232ecb24",
+      "title": "2027 WAIC Hong Kong Hosts Hong Kongs First Human-Robot Run, Open to All",
+      "start_time": "10 Dec 2026",
+      "location": "Hong Kong Science Park",
+      "source": "HKSTP",
+      "url": "https://www.hkstp.org/en/park-life/news-and-events/news/2027-WAIC-Hong-Kong",
+      "tags": [
+        "AI"
+      ]
+    },
     {
       "id": "dd9a4cebc12dc6d431fdf7bdc4c9243d",
       "title": "Cummins Opened Its First AI Lab at Hong Kong Science Park",
@@ -8,6 +19,17 @@
       "location": "Hong Kong Science Park",
       "source": "HKSTP",
       "url": "https://www.hkstp.org/en/park-life/news-and-events/news/all-news/cummins-hk",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "f0c271c3b47123c275bad465f20285e4",
+      "title": "HKSTP and AMD Join Hands to Build Hong Kongs First AI Developer Community",
+      "start_time": "01 Dec 2026",
+      "location": "Hong Kong Science Park",
+      "source": "HKSTP",
+      "url": "https://www.hkstp.org/en/park-life/news-and-events/news/HKSTP-and-AMD-Join-Hands-to-Build-Hong-Kong-First-AI-Developer-Community",
       "tags": [
         "AI"
       ]
@@ -151,17 +173,6 @@
       "location": "Hong Kong Science Park",
       "source": "HKSTP",
       "url": "https://www.hkstp.org/en/park-life/news-and-events/news/HKSTP-SKH-AI-Carnival",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "5d63960249bddbcdcda9e1124e89bf62",
-      "title": "HKSTP and CSD renew MOU to deepen sustainable development of Smart Prison",
-      "start_time": "27 Jul 2026",
-      "location": "Hong Kong Science Park",
-      "source": "HKSTP",
-      "url": "https://www.hkstp.org/en/park-life/news-and-events/news/HKSTP-Renew-MoU-With-CSD",
       "tags": [
         "AI"
       ]
