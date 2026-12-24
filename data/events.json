@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-23T08:24:42.522503Z",
+  "generated_at": "2026-12-24T08:23:28.914693Z",
   "events": [
+    {
+      "id": "7bc20644498b0559efb40c8f6660d481",
+      "title": "科技園公司與河套發展署合辦深港創科資源對接會(Content only available in Chinese)",
+      "start_time": "17 Dec 2026",
+      "location": "Hong Kong Science Park",
+      "source": "HKSTP",
+      "url": "https://www.hkstp.org/en/park-life/news-and-events/news/sz-hk-collaboration",
+      "tags": [
+        "AI"
+      ]
+    },
     {
       "id": "fc799b87ecdb77abd0606ecc232ecb24",
       "title": "2027 WAIC Hong Kong Hosts Hong Kongs First Human-Robot Run, Open to All",
@@ -162,17 +173,6 @@
       "location": "Hong Kong Science Park",
       "source": "HKSTP",
       "url": "https://www.hkstp.org/en/park-life/news-and-events/news/HKSTP-and-CLP-Power-Drive-Residential-Electrification-at-Sustainable-Residential-Living-Conference",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "dbdfb6a82e86f958940950ce0dddb0dc",
-      "title": "HKSTP Youth InnoExplorers Programme Brings IT Education Beyond the Campus through AI Carnival",
-      "start_time": "14 Aug 2026",
-      "location": "Hong Kong Science Park",
-      "source": "HKSTP",
-      "url": "https://www.hkstp.org/en/park-life/news-and-events/news/HKSTP-SKH-AI-Carnival",
       "tags": [
         "AI"
       ]
