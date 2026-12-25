@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T08:23:28.914693Z",
+  "generated_at": "2026-12-25T08:39:58.079568Z",
   "events": [
     {
       "id": "7bc20644498b0559efb40c8f6660d481",
@@ -178,28 +178,6 @@
       ]
     },
     {
-      "id": "1b916598ba4b3af9606fff5b850bb636",
-      "title": "Exploration of AI in Vision Accessibility (June 24, 2026)",
-      "start_time": null,
-      "location": "Hong Kong",
-      "source": "AI Tinkerers",
-      "url": "https://hong-kong.aitinkerers.org/talks/rsvp_blAbox5WGOA",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "e8480f53e3c36a18084322d910adbfd4",
-      "title": "Building Graph Navigation Tool for the Visually Impaired (June 24, 2026)",
-      "start_time": null,
-      "location": "Hong Kong",
-      "source": "AI Tinkerers",
-      "url": "https://hong-kong.aitinkerers.org/talks/rsvp_5Setv57KQwQ",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
       "id": "18720ab1ce679d777c1f235f4512c535",
       "title": "Separating Real Errors from False Alarms: Evidence-Chain Verification for Financial Disclosure (November 18, 2026)",
       "start_time": null,
@@ -244,17 +222,6 @@
       ]
     },
     {
-      "id": "4e60410a0619b929ccc8e402bac17084",
-      "title": "Hearing the Room Across Language: Building Catch’s Realtime iPhone Interpreter (June 24, 2026)",
-      "start_time": null,
-      "location": "Hong Kong",
-      "source": "AI Tinkerers",
-      "url": "https://hong-kong.aitinkerers.org/talks/rsvp_vLe9DwZ90cU",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
       "id": "bceeb47558eb3cd2df2ad73c0195e5a8",
       "title": "Canto101: Learn Cantonese with Karaoke & Interactive Role-Play. (July 29, 2026)",
       "start_time": null,
@@ -266,23 +233,45 @@
       ]
     },
     {
+      "id": "da087d73815048d1aa6a0794f0d29e1c",
+      "title": "From Meow to Mastery: Building MathCat’s Adaptive Learning Platform (August 31, 2026)",
+      "start_time": null,
+      "location": "Hong Kong",
+      "source": "AI Tinkerers",
+      "url": "https://hong-kong.aitinkerers.org/talks/rsvp_nk7cD0uzBpI",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "cb9fb69b0bdff71b3e8830ff21404082",
+      "title": "Schema through the chain: one contract intact across 3+ levels of multi-agent delegation (September 29, 2026)",
+      "start_time": null,
+      "location": "Hong Kong",
+      "source": "AI Tinkerers",
+      "url": "https://hong-kong.aitinkerers.org/talks/rsvp_DkZBficStKM",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "6cc94f70ebfa96504988e3ad7e52b032",
+      "title": "Intelligence Wants to Be Free: But Every Step Has a Premium (November 18, 2026)",
+      "start_time": null,
+      "location": "Hong Kong",
+      "source": "AI Tinkerers",
+      "url": "https://hong-kong.aitinkerers.org/talks/rsvp_bDp3hxYCk_Q",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
       "id": "6b44565627d44eb777386b065ddf7a83",
       "title": "K",
       "start_time": null,
       "location": "Hong Kong",
       "source": "AI Tinkerers",
       "url": "https://hong-kong.aitinkerers.org/talks/rsvp_A_kAhDn_h2M",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "0cb49f865969b4e6472a2de8003a8170",
-      "title": "A",
-      "start_time": null,
-      "location": "Hong Kong",
-      "source": "AI Tinkerers",
-      "url": "https://hong-kong.aitinkerers.org/talks/rsvp_bDp3hxYCk_Q",
       "tags": [
         "AI"
       ]
@@ -338,17 +327,6 @@
       "location": "Hong Kong",
       "source": "AI Tinkerers",
       "url": "https://hong-kong.aitinkerers.org/talks/rsvp_E97RrmNTl4A",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "6bbda89dee868416120ada688a7c6c34",
-      "title": "B",
-      "start_time": null,
-      "location": "Hong Kong",
-      "source": "AI Tinkerers",
-      "url": "https://hong-kong.aitinkerers.org/talks/rsvp_DkZBficStKM",
       "tags": [
         "AI"
       ]
