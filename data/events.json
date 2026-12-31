@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T09:01:26.210759Z",
+  "generated_at": "2026-12-31T09:00:04.120056Z",
   "events": [
     {
       "id": "7bc20644498b0559efb40c8f6660d481",
@@ -162,17 +162,6 @@
       "location": "Hong Kong Science Park",
       "source": "HKSTP",
       "url": "https://www.hkstp.org/en/park-life/news-and-events/news/all-news/fhki",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "9d6cbb05510b13ad74fa3fe7b784834f",
-      "title": "HKSTP and CLP Power Drive Residential Electrification atSustainable Residential Living Conference",
-      "start_time": "20 Aug 2026",
-      "location": "Hong Kong Science Park",
-      "source": "HKSTP",
-      "url": "https://www.hkstp.org/en/park-life/news-and-events/news/HKSTP-and-CLP-Power-Drive-Residential-Electrification-at-Sustainable-Residential-Living-Conference",
       "tags": [
         "AI"
       ]
